@@ -1,0 +1,90 @@
+body{
+   background-image: url(../images/pexels-joshsorenson-154147.jpg);
+   background-size: cover ;
+    
+}
+.footer
+{
+    color: black;
+    text-align: center;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: white;
+}
+
+/* homepage */
+.indexheading
+{
+    color: wheat;
+    background-color: purple;
+    font-size: 60px;
+    text-align: center;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin-bottom:0 ;
+
+}
+
+.indexsubheading
+{
+    color: purple;
+    background-color: wheat;
+    font-size: 20px;
+    padding: 5px;
+    margin: 0;
+    text-align: center;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    
+
+}
+.cardcont
+{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 85px;
+}
+.cta
+{
+    text-align: center;
+    margin-left: 20px;
+    margin-top: 70px;
+    
+}
+.ctabutton
+{
+    background-color: wheat;
+    color: purple;
+    border: 3px solid purple;
+    border-radius: 3px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+    width: 150px;
+    height: 30px;
+}
+.ctabutton:hover
+{
+    background-color: purple;
+    color: wheat;
+    border: 3px solid wheat;
+}
+
+/* register */
+.label{
+    color: wheat;
+}
+
+form
+{
+    border: 5px solid beige;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.631);
+    width: 500px;
+    margin-left: 500px;
+    margin-top: 50px;
+    padding-bottom: 20px;
+    padding-top: 20px;
+}
+/*  */
